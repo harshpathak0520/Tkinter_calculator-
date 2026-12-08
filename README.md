@@ -30,13 +30,6 @@ python Assignment_6.py
 4. Click `=` to display the result.
 5. Click `CLEAR` to reset and start a new calculation.
 
-## File Structure
-
-```
-Assignment_6.zip
-└── Assignment_6.py   # Main application file
-```
-
 ## Notes
 
 - The calculator handles **integer inputs only**; decimal input is not supported.
